@@ -1,0 +1,39 @@
+{
+  "dataset_id": "ndvi_sentinel2_moc_chau",
+  "name": "Sentinel-2 MSI Normalized Difference Vegetation Index (NDVI) - Peak Dry Season",
+  "category": "vegetation",
+  "source": "Copernicus Sentinel-2 Level-2A (ESA)",
+  "data_type": "Raster",
+  "file_format": "GeoTIFF",
+  "crs": "EPSG:4326",
+  "crs_target": "EPSG:32648",
+  "spatial_extent": {
+    "west": 104.50,
+    "south": 20.65,
+    "east": 105.05,
+    "north": 21.05
+  },
+  "raster_dimensions": {
+    "width": 1980,
+    "height": 1440,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "pixel_size_m": 30.0
+  },
+  "formula": "(B8 - B4) / (B8 + B4)",
+  "spectral_bands": {
+    "B4": "Red (665 nm, 10m)",
+    "B8": "NIR (842 nm, 10m)"
+  },
+  "statistics": {
+    "min_ndvi": -0.22,
+    "max_ndvi": 0.88,
+    "mean_ndvi": 0.54,
+    "std_ndvi": 0.18
+  },
+  "acquisition_date": "2024-03-15",
+  "cloud_cover_pct": 2.1,
+  "status": "ready_for_preprocessing",
+  "license": "CC-BY 4.0 (Copernicus Open Access)"
+}

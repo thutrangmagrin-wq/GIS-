@@ -1,0 +1,105 @@
+{
+  "source": "NASA POWER Agroclimatology Daily API",
+  "location": {
+    "name": "Moc Chau Plateau, Son La, Vietnam",
+    "latitude": 20.842,
+    "longitude": 104.643,
+    "elevation_m": 1050
+  },
+  "temporal_extent": {
+    "period": "Mùa khô cao điểm (Dry Season: Tháng 11 - Tháng 4)",
+    "baseline_years": "2020-2024"
+  },
+  "parameters_description": {
+    "T2M": "Nhiệt độ trung bình không khí tại 2m (°C)",
+    "T2M_MAX": "Nhiệt độ tối đa tại 2m (°C)",
+    "T2M_MIN": "Nhiệt độ tối thiểu tại 2m (°C)",
+    "RH2M": "Độ ẩm tương đối (%)",
+    "PRECTOTCORR": "Lượng mưa tích lũy ngày (mm/ngày)",
+    "WS2M": "Tốc độ gió tại 2m (m/s)",
+    "VPD": "Thâm hụt áp suất hơi nước (Vapor Pressure Deficit, kPa)"
+  },
+  "monthly_dry_season_summary": [
+    {
+      "month": 11,
+      "month_name": "Tháng 11",
+      "t2m_mean": 17.8,
+      "t2m_max": 23.4,
+      "t2m_min": 13.5,
+      "rh2m_pct": 74.2,
+      "precip_mm_month": 32.5,
+      "wind_speed_ms": 2.1,
+      "vpd_kpa": 0.58,
+      "fire_danger_climatology": "Low"
+    },
+    {
+      "month": 12,
+      "month_name": "Tháng 12",
+      "t2m_mean": 14.5,
+      "t2m_max": 21.0,
+      "t2m_min": 9.8,
+      "rh2m_pct": 68.5,
+      "precip_mm_month": 18.2,
+      "wind_speed_ms": 2.3,
+      "vpd_kpa": 0.65,
+      "fire_danger_climatology": "Moderate"
+    },
+    {
+      "month": 1,
+      "month_name": "Tháng 1",
+      "t2m_mean": 14.2,
+      "t2m_max": 20.8,
+      "t2m_min": 9.2,
+      "rh2m_pct": 65.1,
+      "precip_mm_month": 16.4,
+      "wind_speed_ms": 2.5,
+      "vpd_kpa": 0.72,
+      "fire_danger_climatology": "Moderate"
+    },
+    {
+      "month": 2,
+      "month_name": "Tháng 2",
+      "t2m_mean": 16.9,
+      "t2m_max": 24.5,
+      "t2m_min": 11.5,
+      "rh2m_pct": 58.4,
+      "precip_mm_month": 21.0,
+      "wind_speed_ms": 2.8,
+      "vpd_kpa": 0.95,
+      "fire_danger_climatology": "High"
+    },
+    {
+      "month": 3,
+      "month_name": "Tháng 3",
+      "t2m_mean": 21.2,
+      "t2m_max": 29.6,
+      "t2m_min": 15.2,
+      "rh2m_pct": 51.2,
+      "precip_mm_month": 28.5,
+      "wind_speed_ms": 3.4,
+      "vpd_kpa": 1.42,
+      "fire_danger_climatology": "Very High"
+    },
+    {
+      "month": 4,
+      "month_name": "Tháng 4",
+      "t2m_mean": 24.8,
+      "t2m_max": 33.2,
+      "t2m_min": 18.6,
+      "rh2m_pct": 48.6,
+      "precip_mm_month": 45.0,
+      "wind_speed_ms": 3.6,
+      "vpd_kpa": 1.68,
+      "fire_danger_climatology": "Very High"
+    }
+  ],
+  "peak_fire_window": {
+    "start": "02-15",
+    "end": "04-20",
+    "dominant_factors": [
+      "Độ ẩm tương đối giảm xuống dưới 50%",
+      "Gió phơn Tây Nam khô nóng tốc độ 3.5 - 5.0 m/s",
+      "VPD > 1.4 kPa gây kiệt nước tế bào thực bì"
+    ]
+  }
+}

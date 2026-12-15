@@ -1,0 +1,186 @@
+{
+  "system": "WILDFIRE INTELLIGENCE - Geospatial Data Catalog",
+  "version": "1.0.0",
+  "study_area": {
+    "id": "moc_chau_son_la",
+    "name": "Huyện Mộc Châu, tỉnh Sơn La",
+    "target_crs": "EPSG:32648",
+    "geographic_crs": "EPSG:4326"
+  },
+  "datasets": [
+    {
+      "dataset_id": "ds_admin_boundary_01",
+      "name": "Ranh giới hành chính Huyện Mộc Châu",
+      "category": "boundary",
+      "description": "Ranh giới địa lý hành chính cấp huyện phục vụ cắt và giới hạn không gian phân tích GIS",
+      "data_source": "GADM Vietnam Level-2 / Cục Đo đạc Bản đồ",
+      "data_type": "Vector",
+      "file_format": "GeoJSON",
+      "crs": "EPSG:4326",
+      "spatial_resolution": "1:50,000",
+      "collection_date": "2024-01-01",
+      "upload_date": "2026-11-21T00:00:00Z",
+      "processing_status": "validated",
+      "file_path": "datasets/raw/study_area_moc_chau.geojson",
+      "license": "Open Data (GADM Academic)",
+      "metadata": {
+        "features_count": 1,
+        "geometry_type": "Polygon",
+        "area_km2": 1081.7,
+        "perimeter_km": 196.4,
+        "bbox": [104.532, 20.670, 104.985, 21.018]
+      }
+    },
+    {
+      "dataset_id": "ds_firms_hotspots_02",
+      "name": "Điểm nhiệt cháy rừng vệ tinh NASA FIRMS (2021-2024)",
+      "category": "fire_history",
+      "description": "Dữ liệu hotspot quan sát từ vệ tinh VIIRS 375m trong các mùa khô cao điểm dùng để kiểm định độc lập mô hình",
+      "data_source": "NASA FIRMS (Earthdata)",
+      "data_type": "Point Vector / Tabular",
+      "file_format": "CSV",
+      "crs": "EPSG:4326",
+      "spatial_resolution": "375m",
+      "collection_date": "2021-01-01 to 2024-05-31",
+      "upload_date": "2026-11-21T00:00:00Z",
+      "processing_status": "validated",
+      "file_path": "datasets/raw/fire_events_moc_chau_2021_2024.csv",
+      "license": "NASA Open Data Policy",
+      "metadata": {
+        "records_count": 32,
+        "instrument": "VIIRS S-NPP / NOAA-20",
+        "dry_season_months": [1, 2, 3, 4],
+        "high_confidence_pct": 59.4,
+        "max_frp_mw": 44.5
+      }
+    },
+    {
+      "dataset_id": "ds_osm_roads_03",
+      "name": "Mạng lưới giao thông Huyện Mộc Châu",
+      "category": "infrastructure",
+      "description": "Mạng lưới quốc lộ (QL6, QL43), tỉnh lộ, đường liên xã và đường mòn lâm nghiệp tính khoảng cách phát sinh nguồn lửa",
+      "data_source": "OpenStreetMap Contributors",
+      "data_type": "LineString Vector",
+      "file_format": "GeoJSON",
+      "crs": "EPSG:4326",
+      "spatial_resolution": "1:25,000",
+      "collection_date": "2024-02-01",
+      "upload_date": "2026-11-21T00:00:00Z",
+      "processing_status": "validated",
+      "file_path": "datasets/raw/roads_moc_chau.geojson",
+      "license": "Open Data Commons Open Database License (ODbL)",
+      "metadata": {
+        "features_count": 6,
+        "total_length_km": 142.8,
+        "classes": ["primary", "secondary", "tertiary", "track"]
+      }
+    },
+    {
+      "dataset_id": "ds_osm_settlements_04",
+      "name": "Khu dân cư và điểm dân sinh Mộc Châu",
+      "category": "infrastructure",
+      "description": "Vị trí thị trấn, cụm dân cư, bản làng nông thôn tính bán kính tiếp xúc và tác động của hoạt động con người",
+      "data_source": "OpenStreetMap Contributors",
+      "data_type": "Point Vector",
+      "file_format": "GeoJSON",
+      "crs": "EPSG:4326",
+      "spatial_resolution": "1:25,000",
+      "collection_date": "2024-02-01",
+      "upload_date": "2026-11-21T00:00:00Z",
+      "processing_status": "validated",
+      "file_path": "datasets/raw/settlements_moc_chau.geojson",
+      "license": "ODbL",
+      "metadata": {
+        "features_count": 8,
+        "urban_centers": 2,
+        "rural_villages": 6,
+        "total_est_population": 80900
+      }
+    },
+    {
+      "dataset_id": "ds_srtm_dem_05",
+      "name": "Mô hình số độ cao NASA SRTM 30m Mộc Châu",
+      "category": "terrain",
+      "description": "Dữ liệu độ cao số trích xuất độ dốc (slope) và hướng phơi sườn dốc (aspect) ảnh hưởng đến tốc độ lan truyền lửa",
+      "data_source": "NASA Shuttle Radar Topography Mission (SRTM)",
+      "data_type": "Raster",
+      "file_format": "GeoTIFF",
+      "crs": "EPSG:4326",
+      "spatial_resolution": "30m (1 arc-second)",
+      "collection_date": "2020-01-01",
+      "upload_date": "2026-11-21T00:00:00Z",
+      "processing_status": "ready_for_preprocessing",
+      "file_path": "datasets/raw/dem_moc_chau_spec.json",
+      "license": "Public Domain",
+      "metadata": {
+        "width": 1980,
+        "height": 1440,
+        "elevation_min_m": 284.0,
+        "elevation_max_m": 1998.0,
+        "nodata": -9999.0
+      }
+    },
+    {
+      "dataset_id": "ds_sentinel2_ndvi_06",
+      "name": "Chỉ số thực vật NDVI Sentinel-2 mùa khô",
+      "category": "vegetation",
+      "description": "Chỉ số chênh lệch thực vật chuẩn hóa phản ánh độ xanh, độ ẩm và sinh khối khô của thảm rừng trong mùa khô",
+      "data_source": "European Space Agency (Copernicus Sentinel-2 L2A)",
+      "data_type": "Raster",
+      "file_format": "GeoTIFF",
+      "crs": "EPSG:4326",
+      "spatial_resolution": "30m (Resampled)",
+      "collection_date": "2024-03-15",
+      "upload_date": "2026-11-21T00:00:00Z",
+      "processing_status": "ready_for_preprocessing",
+      "file_path": "datasets/raw/ndvi_moc_chau_spec.json",
+      "license": "CC-BY 4.0",
+      "metadata": {
+        "formula": "(B8 - B4) / (B8 + B4)",
+        "mean_ndvi": 0.54,
+        "cloud_cover_pct": 2.1
+      }
+    },
+    {
+      "dataset_id": "ds_worldcover_landcover_07",
+      "name": "Bản đồ lớp phủ mặt đất ESA WorldCover 10m",
+      "category": "vegetation",
+      "description": "Phân loại các kiểu thảm phủ: rừng cây, nương rẫy, đồi trọc, trảng cỏ để gán chỉ số bắt lửa của vật liệu cháy",
+      "data_source": "ESA WorldCover v200",
+      "data_type": "Raster",
+      "file_format": "GeoTIFF",
+      "crs": "EPSG:4326",
+      "spatial_resolution": "30m (Resampled)",
+      "collection_date": "2021-12-31",
+      "upload_date": "2026-11-21T00:00:00Z",
+      "processing_status": "ready_for_preprocessing",
+      "file_path": "datasets/raw/landcover_moc_chau_spec.json",
+      "license": "CC-BY 4.0",
+      "metadata": {
+        "classes_count": 7,
+        "dominant_class": "Tree cover (10) & Cropland (40)"
+      }
+    },
+    {
+      "dataset_id": "ds_nasa_power_climate_08",
+      "name": "Chuỗi khí tượng mùa khô Mộc Châu (NASA POWER)",
+      "category": "climate",
+      "description": "Dữ liệu nhiệt độ, độ ẩm tương đối, lượng mưa và thâm hụt áp suất hơi nước (VPD) trong các tháng mùa khô",
+      "data_source": "NASA POWER Agroclimatology API",
+      "data_type": "Tabular",
+      "file_format": "JSON",
+      "crs": "EPSG:4326",
+      "spatial_resolution": "Point / 0.5 deg grid",
+      "collection_date": "2020-2024",
+      "upload_date": "2026-11-21T00:00:00Z",
+      "processing_status": "validated",
+      "file_path": "datasets/raw/climate_moc_chau_dry_season.json",
+      "license": "NASA Open Data",
+      "metadata": {
+        "min_rh2m_pct": 48.6,
+        "max_t2m_degc": 33.2,
+        "peak_fire_months": [2, 3, 4]
+      }
+    }
+  ]
+}

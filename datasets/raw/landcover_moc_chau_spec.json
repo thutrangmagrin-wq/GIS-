@@ -1,0 +1,63 @@
+{
+  "dataset_id": "landcover_worldcover_moc_chau",
+  "name": "ESA WorldCover 10m Land Cover - Moc Chau",
+  "category": "vegetation",
+  "source": "European Space Agency (ESA) WorldCover 10m 2021 v200",
+  "data_type": "Raster",
+  "file_format": "GeoTIFF",
+  "crs": "EPSG:4326",
+  "crs_target": "EPSG:32648",
+  "spatial_extent": {
+    "west": 104.50,
+    "south": 20.65,
+    "east": 105.05,
+    "north": 21.05
+  },
+  "raster_dimensions": {
+    "width": 1980,
+    "height": 1440,
+    "bands": 1,
+    "dtype": "uint8",
+    "nodata": 0
+  },
+  "class_legend": {
+    "10": {
+      "name": "Tree cover (Rừng cây lá rộng / Rừng thường xanh)",
+      "fire_fuel_weight": 3,
+      "color": "#006400"
+    },
+    "20": {
+      "name": "Shrubland (Cây bụi / Trảng cỏ)",
+      "fire_fuel_weight": 5,
+      "color": "#ffbb22"
+    },
+    "30": {
+      "name": "Grassland (Đồng cỏ tự nhiên)",
+      "fire_fuel_weight": 5,
+      "color": "#ffff4c"
+    },
+    "40": {
+      "name": "Cropland (Nương rẫy canh tác / Đất ngô, chè)",
+      "fire_fuel_weight": 4,
+      "color": "#f096ff"
+    },
+    "50": {
+      "name": "Built-up (Khu dân cư / Đất xây dựng)",
+      "fire_fuel_weight": 2,
+      "color": "#fa0000"
+    },
+    "60": {
+      "name": "Bare / Sparse vegetation (Đất trống / Đồi trọc)",
+      "fire_fuel_weight": 4,
+      "color": "#b4b4b4"
+    },
+    "80": {
+      "name": "Permanent water bodies (Sông Đà / Hồ nước)",
+      "fire_fuel_weight": 1,
+      "color": "#0064c8"
+    }
+  },
+  "collection_date": "2021-12-31",
+  "status": "ready_for_preprocessing",
+  "license": "Creative Commons Attribution 4.0 International"
+}

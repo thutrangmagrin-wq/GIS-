@@ -1,0 +1,47 @@
+{
+  "dataset_id": "dem_srtm_30m_moc_chau",
+  "name": "NASA SRTM Digital Elevation Model 30m - Moc Chau",
+  "category": "terrain",
+  "source": "NASA JPL / USGS SRTM GL1 v003",
+  "data_type": "Raster",
+  "file_format": "GeoTIFF",
+  "crs": "EPSG:4326",
+  "crs_target": "EPSG:32648",
+  "spatial_extent": {
+    "west": 104.50,
+    "south": 20.65,
+    "east": 105.05,
+    "north": 21.05
+  },
+  "raster_dimensions": {
+    "width": 1980,
+    "height": 1440,
+    "bands": 1,
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "pixel_size_deg": 0.000277777777778,
+    "approx_pixel_size_m": 30.0
+  },
+  "affine_transform": [
+    0.000277777777778,
+    0.0,
+    104.50,
+    0.0,
+    -0.000277777777778,
+    21.05
+  ],
+  "statistics": {
+    "min_elevation_m": 284.0,
+    "max_elevation_m": 1998.0,
+    "mean_elevation_m": 1042.5,
+    "std_elevation_m": 312.8
+  },
+  "derived_products": [
+    "slope_degrees",
+    "aspect_degrees",
+    "terrain_roughness_index"
+  ],
+  "collection_date": "2020-01-01",
+  "status": "ready_for_preprocessing",
+  "license": "Public Domain / NASA Open Data Policy"
+}

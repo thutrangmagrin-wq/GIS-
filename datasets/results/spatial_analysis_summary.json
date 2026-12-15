@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-09T12:45:39.369763+00:00",
+  "study_area": "Huyện Mộc Châu, tỉnh Sơn La",
+  "projected_crs": "EPSG:32648",
+  "output_crs": "EPSG:4326",
+  "grid_cell_size_m": 2000,
+  "total_cells": 332,
+  "total_analyzed_area_km2": 1180.05,
+  "tin_triangles_count": 70,
+  "mean_dist_to_road_m": 4136.5,
+  "mean_dist_to_settlement_m": 10569.6,
+  "quantile_thresholds": [
+    2.1269,
+    2.449,
+    2.7087,
+    3.1677
+  ],
+  "validation": {
+    "total_firms_hotspots": 32,
+    "matched_within_study_grid": 32,
+    "in_high_or_very_high_count": 27,
+    "in_high_or_very_high_pct": 84.38
+  },
+  "risk_levels": [
+    {
+      "risk_level": 1,
+      "name": "Very Low",
+      "label_vi": "Rất thấp",
+      "color": "#10B981",
+      "cell_count": 89,
+      "area_km2": 295.02,
+      "area_pct": 25.0,
+      "firms_hotspots_count": 0
+    },
+    {
+      "risk_level": 2,
+      "name": "Low",
+      "label_vi": "Thấp",
+      "color": "#34D399",
+      "cell_count": 61,
+      "area_km2": 210.45,
+      "area_pct": 17.83,
+      "firms_hotspots_count": 0
+    },
+    {
+      "risk_level": 3,
+      "name": "Moderate",
+      "label_vi": "Trung bình",
+      "color": "#FBBF24",
+      "cell_count": 56,
+      "area_km2": 203.85,
+      "area_pct": 17.28,
+      "firms_hotspots_count": 5
+    },
+    {
+      "risk_level": 4,
+      "name": "High",
+      "label_vi": "Cao",
+      "color": "#F97316",
+      "cell_count": 61,
+      "area_km2": 224.57,
+      "area_pct": 19.03,
+      "firms_hotspots_count": 7
+    },
+    {
+      "risk_level": 5,
+      "name": "Very High",
+      "label_vi": "Rất cao",
+      "color": "#EF4444",
+      "cell_count": 65,
+      "area_km2": 246.15,
+      "area_pct": 20.86,
+      "firms_hotspots_count": 20
+    }
+  ]
+}

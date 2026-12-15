@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "name": "study_area_moc_chau",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "moc_chau_son_la",
+        "name": "Huyện Mộc Châu",
+        "province": "Sơn La",
+        "region": "Tây Bắc",
+        "country": "Việt Nam",
+        "admin_level": 2,
+        "gadm_id": "VNM.54.8_1",
+        "area_km2": 1081.7,
+        "perimeter_km": 196.4,
+        "elevation_mean_m": 1050,
+        "elevation_min_m": 280,
+        "elevation_max_m": 2000,
+        "climate_zone": "Cận nhiệt đới gió mùa vùng núi, mùa khô kéo dài tháng 11 - 4",
+        "forest_area_ha": 52400.0,
+        "forest_coverage_pct": 48.4,
+        "crs_native": "EPSG:3405",
+        "created_at": "2026-11-21T00:00:00Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [104.625, 21.018],
+            [104.672, 21.015],
+            [104.718, 20.998],
+            [104.764, 20.985],
+            [104.812, 20.970],
+            [104.858, 20.942],
+            [104.895, 20.908],
+            [104.932, 20.875],
+            [104.960, 20.840],
+            [104.985, 20.805],
+            [104.972, 20.768],
+            [104.945, 20.735],
+            [104.912, 20.708],
+            [104.878, 20.685],
+            [104.835, 20.672],
+            [104.792, 20.670],
+            [104.748, 20.682],
+            [104.710, 20.702],
+            [104.672, 20.730],
+            [104.640, 20.762],
+            [104.605, 20.795],
+            [104.572, 20.828],
+            [104.545, 20.865],
+            [104.532, 20.902],
+            [104.538, 20.940],
+            [104.558, 20.975],
+            [104.590, 21.002],
+            [104.625, 21.018]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Docs & reports (exclude guides/reports)
+docs/
+*.docx
+.gitkeep
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.local

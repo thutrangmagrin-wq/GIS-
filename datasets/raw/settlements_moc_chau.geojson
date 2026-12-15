@@ -1,0 +1,132 @@
+{
+  "type": "FeatureCollection",
+  "name": "settlements_moc_chau",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 2001,
+        "name": "Thị trấn Mộc Châu",
+        "place": "town",
+        "population": 15400,
+        "is_urban": true,
+        "buffer_risk_m": 500
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [104.640, 20.845]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 2002,
+        "name": "Thị trấn Nông trường Mộc Châu",
+        "place": "town",
+        "population": 28600,
+        "is_urban": true,
+        "buffer_risk_m": 600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [104.685, 20.825]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 2003,
+        "name": "Xã Chiềng Sơn",
+        "place": "village",
+        "population": 7200,
+        "is_urban": false,
+        "buffer_risk_m": 800
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [104.625, 20.755]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 2004,
+        "name": "Xã Đông Sang",
+        "place": "village",
+        "population": 6100,
+        "is_urban": false,
+        "buffer_risk_m": 700
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [104.615, 20.820]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 2005,
+        "name": "Xã Lóng Sập",
+        "place": "village",
+        "population": 4800,
+        "is_urban": false,
+        "buffer_risk_m": 1000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [104.610, 20.690]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 2006,
+        "name": "Xã Tân Lập",
+        "place": "village",
+        "population": 5900,
+        "is_urban": false,
+        "buffer_risk_m": 800
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [104.775, 20.915]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 2007,
+        "name": "Xã Mường Sang",
+        "place": "village",
+        "population": 6700,
+        "is_urban": false,
+        "buffer_risk_m": 750
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [104.580, 20.860]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": 2008,
+        "name": "Xã Chiềng Hắc",
+        "place": "village",
+        "population": 8300,
+        "is_urban": false,
+        "buffer_risk_m": 900
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [104.720, 20.880]
+      }
+    }
+  ]
+}

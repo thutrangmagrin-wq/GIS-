@@ -1,0 +1,140 @@
+{
+  "timestamp": "2026-11-21T15:01:45.492204+00:00",
+  "catalog_file": "datasets\\metadata\\catalog.json",
+  "total_datasets": 8,
+  "passed_count": 8,
+  "failed_count": 0,
+  "results": [
+    {
+      "dataset_id": "ds_admin_boundary_01",
+      "name": "Ranh giới hành chính Huyện Mộc Châu",
+      "file_path": "datasets/raw/study_area_moc_chau.geojson",
+      "status": "PASSED",
+      "details": {
+        "format": "GeoJSON",
+        "file_exists": true,
+        "valid_json": true,
+        "geometry_valid": true,
+        "crs_valid": true,
+        "bbox_within_extent": true,
+        "feature_count": 1,
+        "errors": [],
+        "crs_detected": "EPSG:4326",
+        "total_bounds": [
+          104.532,
+          20.67,
+          104.985,
+          21.018
+        ]
+      }
+    },
+    {
+      "dataset_id": "ds_firms_hotspots_02",
+      "name": "Điểm nhiệt cháy rừng vệ tinh NASA FIRMS (2021-2024)",
+      "file_path": "datasets/raw/fire_events_moc_chau_2021_2024.csv",
+      "status": "PASSED",
+      "details": {
+        "format": "CSV",
+        "file_exists": true,
+        "schema_valid": true,
+        "outliers_found": false,
+        "row_count": 32,
+        "errors": []
+      }
+    },
+    {
+      "dataset_id": "ds_osm_roads_03",
+      "name": "Mạng lưới giao thông Huyện Mộc Châu",
+      "file_path": "datasets/raw/roads_moc_chau.geojson",
+      "status": "PASSED",
+      "details": {
+        "format": "GeoJSON",
+        "file_exists": true,
+        "valid_json": true,
+        "geometry_valid": true,
+        "crs_valid": true,
+        "bbox_within_extent": true,
+        "feature_count": 6,
+        "errors": [],
+        "crs_detected": "EPSG:4326",
+        "total_bounds": [
+          104.55,
+          20.68,
+          104.88,
+          20.96
+        ]
+      }
+    },
+    {
+      "dataset_id": "ds_osm_settlements_04",
+      "name": "Khu dân cư và điểm dân sinh Mộc Châu",
+      "file_path": "datasets/raw/settlements_moc_chau.geojson",
+      "status": "PASSED",
+      "details": {
+        "format": "GeoJSON",
+        "file_exists": true,
+        "valid_json": true,
+        "geometry_valid": true,
+        "crs_valid": true,
+        "bbox_within_extent": true,
+        "feature_count": 8,
+        "errors": [],
+        "crs_detected": "EPSG:4326",
+        "total_bounds": [
+          104.58,
+          20.69,
+          104.775,
+          20.915
+        ]
+      }
+    },
+    {
+      "dataset_id": "ds_srtm_dem_05",
+      "name": "Mô hình số độ cao NASA SRTM 30m Mộc Châu",
+      "file_path": "datasets/raw/dem_moc_chau_spec.json",
+      "status": "PASSED",
+      "details": {
+        "format": "RasterSpec",
+        "file_exists": true,
+        "valid_spec": true,
+        "errors": []
+      }
+    },
+    {
+      "dataset_id": "ds_sentinel2_ndvi_06",
+      "name": "Chỉ số thực vật NDVI Sentinel-2 mùa khô",
+      "file_path": "datasets/raw/ndvi_moc_chau_spec.json",
+      "status": "PASSED",
+      "details": {
+        "format": "RasterSpec",
+        "file_exists": true,
+        "valid_spec": true,
+        "errors": []
+      }
+    },
+    {
+      "dataset_id": "ds_worldcover_landcover_07",
+      "name": "Bản đồ lớp phủ mặt đất ESA WorldCover 10m",
+      "file_path": "datasets/raw/landcover_moc_chau_spec.json",
+      "status": "PASSED",
+      "details": {
+        "format": "RasterSpec",
+        "file_exists": true,
+        "valid_spec": true,
+        "errors": []
+      }
+    },
+    {
+      "dataset_id": "ds_nasa_power_climate_08",
+      "name": "Chuỗi khí tượng mùa khô Mộc Châu (NASA POWER)",
+      "file_path": "datasets/raw/climate_moc_chau_dry_season.json",
+      "status": "PASSED",
+      "details": {
+        "format": "JSON",
+        "file_exists": true,
+        "valid": true,
+        "errors": []
+      }
+    }
+  ]
+}
