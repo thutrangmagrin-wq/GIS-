@@ -6,6 +6,7 @@ function resolveFromHere(relPath: string): string {
 }
 
 export default defineConfig({
+  base: '/GIS-/',
   plugins: [react()],
   resolve: {
     alias: {
